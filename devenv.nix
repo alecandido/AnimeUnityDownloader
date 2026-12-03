@@ -4,6 +4,7 @@
   packages = with pkgs; [
     pre-commit
     poethepoet
+    catt
   ];
 
   languages.python = {
